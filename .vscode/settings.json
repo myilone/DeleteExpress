@@ -1,0 +1,8 @@
+{
+    "appService.defaultWebAppToDeploy": "/subscriptions/3c927f67-015e-4df9-8824-20c801223906/resourceGroups/appsvc_linux_australiasoutheast/providers/Microsoft.Web/sites/DeleteFistWebApp",
+    "appService.deploySubpath": ".",
+    "appService.zipIgnorePattern": [
+        "node_modules{,/**}",
+        ".vscode{,/**}"
+    ]
+}
